@@ -1,0 +1,12 @@
+app:
+  name: "AKASH KUMAR"         # <--- change
+  regNo: "22bce8102"        
+  email: "akash.22bce8102@vitapstudent.ac.in" 
+
+endpoints:
+  generate: "https://bfhldevapigw.healthrx.co.in/hiring/generateWebhook/JAVA"
+  submit: "https://bfhldevapigw.healthrx.co.in/hiring/testWebhook/JAVA"
+
+logging:
+  level:
+    root: INFO
